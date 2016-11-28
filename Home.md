@@ -15,7 +15,7 @@ project-bot is a concept where users can test their coding skills while competin
 
 ### Battle
 
-A bot battle consist in 1 or more bots opposing 1 or more bots in a given arena.
+A bot battle takes place in an arena, and opposes 2 or more teams. Each team has one or more bots. The battle starts with each team's bots spread out randomly near the spawning point, and ends when all bots in a team have been destroyed or all bots on the field have run out of energy.
 
 ### Bot
 
