@@ -11,7 +11,7 @@ Welcome to the project-bot wiki!
 
 ## Introduction
 
-project-bot is a concept where users can test their coding skills while competing against each other in the arena. 
+project-bot is a concept where users can test their coding skills while competing against each other in bot battles. 
 
 ### Battle
 
