@@ -11,7 +11,7 @@ Welcome to the project-bot wiki!
 
 ## Introduction
 
-project-bot is a concept where users can test their coding skills while competing against each other in bot battles. 
+project-bot is a concept where users can test their coding skills while competing against each other in bot battles. Users code virtually every aspect of the bot's behavior and intelligence, and test their work against incrementally intelligent system-defined bots or each other.
 
 ### Battle
 
@@ -23,11 +23,15 @@ Bots are a base frame that can be equipped with a set of modules and has user-de
 
 ### Module
 
-Each modules provides an SDK and has user-defined code deciding how to use the module's abilities. Example modules include weapons, shields, engines, radars, etc.
+Each modules provides an SDK and has user-defined code deciding how to use the module's abilities. Example modules include weapons, shields, engines, radars, energy cells, etc.
 
-### Energy, Power
+### Energy
 
-Energy is a critical resource in project-bot. Bots frames come with their own limited energy source that can be supplemented with energy modules and capacitors. Energy is a finite resource for a bot. When the bot runs out of energy, it won't do anything. Power is a measure of how fast the bot gets to consume its energy. Capacitor modules increase the power output and allow the bot to use more of its modules' abilities at once.
+Energy is a critical resource in project-bot. Bots frames come with their own limited energy source that can be supplemented with energy modules. Energy is a finite resource for a bot. When the bot runs out of energy, it won't do anything.
+
+### Power
+
+Power is a measure of how fast the bot gets to consume its energy. More energy modules mean more power. Additionally, capacitor modules can be charged by other energy sources to increase the power output and allow the bot to use more of its modules' abilities at once.
 
 ### Damage
 
